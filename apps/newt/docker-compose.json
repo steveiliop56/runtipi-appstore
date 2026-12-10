@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "newt",
-      "image": "fosrl/newt:1.21.0",
+      "image": "fosrl/newt:1.22.1",
       "environment": [
         {
           "key": "PANGOLIN_ENDPOINT",
