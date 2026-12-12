@@ -1,6 +1,6 @@
 services:
   trek:
-    image: mauriceboe/trek:5.2.2
+    image: mauriceboe/trek:5.3.0
     environment:
       TZ: ${TZ}
       APP_URL: ${APP_PROTOCOL:-http}://${APP_DOMAIN}
