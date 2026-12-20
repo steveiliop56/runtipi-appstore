@@ -9,8 +9,8 @@
     "development"
   ],
   "description": "Wakapi is an open-source tool that helps you keep track of the time you have spent coding on different projects in different programming languages and more. Ideal for statistics freaks and anyone else.",
-  "tipi_version": 13,
-  "version": "2.19.1",
+  "tipi_version": 14,
+  "version": "2.20.0",
   "source": "https://github.com/muety/wakapi",
   "website": "https://wakapi.dev",
   "exposable": true,
@@ -19,7 +19,7 @@
     "amd64"
   ],
   "created_at": 1766169865980,
-  "updated_at": 1797247905066,
+  "updated_at": 1797734661063,
   "dynamic_config": true,
   "form_fields": [
     {
