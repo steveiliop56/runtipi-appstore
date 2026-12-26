@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "A self hosted platform for tracking various facets of your life - media, fitness etc.",
-  "tipi_version": 36,
-  "version": "v10.6.7",
+  "tipi_version": 37,
+  "version": "v10.7.1",
   "source": "https://github.com/ignisda/ryot",
   "website": "https://ryot.io",
   "exposable": true,
@@ -19,7 +19,7 @@
     "amd64"
   ],
   "created_at": 1766256676500,
-  "updated_at": 1797822361680,
+  "updated_at": 1798256689215,
   "dynamic_config": true,
   "form_fields": [
     {
