@@ -1,6 +1,6 @@
 # Pocket ID
 
-> On the first install you will have to replace `/login` with `/setup` in the Pocket ID URL in order to setup the admin account.
+> If Pocket ID v3 fails to start with permission erros, go to the `runtipi/app-data/steveiliop56/pocket-id` directory and run `sudo chown -R 1000:1000 .` to fix the permissions.
 
 Pocket ID is a simple OIDC provider that allows users to authenticate with their passkeys to your services.
 
