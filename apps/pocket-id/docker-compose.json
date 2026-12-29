@@ -3,13 +3,18 @@
   "services": [
     {
       "name": "pocket-id",
-      "image": "ghcr.io/pocket-id/pocket-id:v2.19.3",
+      "image": "ghcr.io/pocket-id/pocket-id:v3.5.0",
       "internalPort": 1411,
       "isMain": true,
+      "user": "1000:1000",
       "volumes": [
         {
           "hostPath": "${APP_DATA_DIR}/data",
           "containerPath": "/app/data"
+        },
+        {
+          "hostPath": "${APP_DATA_DIR}/data/cache",
+          "containerPath": "/app/cache"
         }
       ],
       "environment": [
@@ -20,14 +25,6 @@
         {
           "key": "TRUST_PROXY",
           "value": "true"
-        },
-        {
-          "key": "PUID",
-          "value": "1000"
-        },
-        {
-          "key": "PGID",
-          "value": "1000"
         },
         {
           "key": "ENCRYPTION_KEY",
