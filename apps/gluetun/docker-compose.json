@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "gluetun",
-      "image": "qmcgaw/gluetun:v3.41.3",
+      "image": "qmcgaw/gluetun:v3.41.4",
       "isMain": true,
       "capAdd": ["NET_ADMIN"],
       "devices": ["/dev/net/tun"],
