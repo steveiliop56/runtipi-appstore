@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "ryot",
-      "image": "ghcr.io/ignisda/ryot:v10.7.6",
+      "image": "ghcr.io/ignisda/ryot:v11.1.0",
       "isMain": true,
       "internalPort": 8000,
       "environment": [
